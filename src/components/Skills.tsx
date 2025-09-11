@@ -1,14 +1,5 @@
 import { motion } from "framer-motion";
-import {
-  Code,
-  Cpu,
-  Database,
-  Globe,
-  PaintBucket,
-  Server,
-  Shield,
-  TrendingUp,
-} from "lucide-react";
+import { Code, Cpu, Database, Globe, Server } from "lucide-react";
 
 const Skills = () => {
   const skillCategories = [
@@ -115,39 +106,6 @@ const Skills = () => {
               </div>
             </motion.div>
           ))}
-        </motion.div>
-
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, amount: 0.2 }}
-          transition={{ duration: 0.6, delay: 0.4 }}
-          className="mt-16 grid grid-cols-1 md:grid-cols-3 gap-8"
-        >
-          <div className="bg-card rounded-xl p-6 shadow-lg border border-gray-800 flex flex-col items-center text-center">
-            <Shield className="h-12 w-12 text-dev-purple mb-4" />
-            <h3 className="text-xl font-bold mb-2">Best Practices</h3>
-            <p className="text-gray-300 text-sm">
-              I prioritize clean code, performance optimization, and security in
-              all my projects.
-            </p>
-          </div>
-          <div className="bg-card rounded-xl p-6 shadow-lg border border-gray-800 flex flex-col items-center text-center">
-            <PaintBucket className="h-12 w-12 text-dev-purple mb-4" />
-            <h3 className="text-xl font-bold mb-2">UI/UX Design</h3>
-            <p className="text-gray-300 text-sm">
-              Creating intuitive, accessible, and visually appealing user
-              interfaces is a passion of mine.
-            </p>
-          </div>
-          <div className="bg-card rounded-xl p-6 shadow-lg border border-gray-800 flex flex-col items-center text-center">
-            <TrendingUp className="h-12 w-12 text-dev-purple mb-4" />
-            <h3 className="text-xl font-bold mb-2">Continuous Learning</h3>
-            <p className="text-gray-300 text-sm">
-              I'm committed to staying current with emerging technologies and
-              best practices.
-            </p>
-          </div>
         </motion.div>
       </div>
     </section>

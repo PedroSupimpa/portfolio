@@ -44,9 +44,9 @@ const Hero = () => {
             transition={{ duration: 0.5, delay: 0.6 }}
             className="text-lg text-gray-300 mb-8 max-w-lg"
           >
-            I am a graduate in Systems Analysis and Development with over 2
-            years of experience. I specialize in React, Next, NestJs, building
-            interactive and high-performance digital solutions.
+            I am a graduate in Systems Analysis and Development with over 3
+            years of experience. I specialize in React, Next.js and NestJS,
+            building interactive and high-performance digital solutions.
           </motion.p>
           <motion.div
             initial={{ opacity: 0, y: 20 }}

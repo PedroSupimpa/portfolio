@@ -1,7 +1,6 @@
-import React from "react";
-import { motion } from "framer-motion";
-import { Calendar, Code2, Coffee, PenTool, User2, Zap } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { motion } from "framer-motion";
+import { Calendar, Coffee, PenTool, User2, Zap } from "lucide-react";
 
 const About = () => {
   const stats = [
@@ -33,10 +32,10 @@ const About = () => {
 
             <div className="space-y-4 text-gray-300">
               <p>
-                Hi, I'm Pedro Souza, a Full-Stack Developer with over 2 years of
-                experience. Currently enrolled in Systems Analysis and
-                Development, I specialize in React and Node.js, developing
-                interactive, high-performance solutions.
+                Hi, I'm Pedro Souza, a Full-Stack Developer with over 3 years of
+                experience. I graduated in Systems Analysis and Development and
+                specialize in React, Next.js and NestJS, developing interactive,
+                high-performance solutions.
               </p>
               <p>
                 My passion for continuous learning drives me to improve my
