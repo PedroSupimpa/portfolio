@@ -59,6 +59,16 @@ const projectsData = [
     liveUrl: "https://www.neuronhire.com",
     isRealProject: true,
   },
+  {
+    id: 5,
+    title: "Hospital Veterinário São Francisco",
+    description:
+      "A website for a veterinary hospital offering various pet care services.",
+    image: "/hvsf.png",
+    tags: ["Vite", "Tailwind CSS"],
+    liveUrl: "https://www.vetsfrancisco.com",
+    isRealProject: true,
+  },
 ];
 
 const Projects = () => {
