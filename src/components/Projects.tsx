@@ -66,7 +66,7 @@ const projectsData = [
       "A website for a veterinary hospital offering various pet care services.",
     image: "/hvsf.png",
     tags: ["Vite", "Tailwind CSS"],
-    liveUrl: "https://www.vetsfrancisco.com",
+    liveUrl: "https://www.hvsaofransisco.com.br",
     isRealProject: true,
   },
 ];
